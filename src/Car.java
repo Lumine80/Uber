@@ -1,12 +1,15 @@
 public class Car {
     Integer id;
     String license;
-    String driver;
+    Account driver;
     Integer passenger;
 
 
-    public void mostrarEspecificaciones() {
-       // System.out.println("" + marca + " " + modelo + " " + memoriaRAM + "GB" + "RAM - Precio: $" + precio + " pesos MXN");
-        System.out.println("Matricula= " + id  + " Documento=" + license +  " Conductor=" +  driver + " Pasajero= " + passenger);
+    public Car(String license, Account driver) {
+        this.license = license;
+        this.driver = driver;
+    }
+    public void printDataCar() {
+        System.out.println("License" + license + " Name Driver: " + driver.name + " Passenger: " + passenger);
     }
 }
